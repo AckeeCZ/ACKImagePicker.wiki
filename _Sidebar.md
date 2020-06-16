@@ -1,7 +1,7 @@
-<details open>
+<details>
 <summary>Types</summary>
 
-  - [ACKImagePicker](ACKImagePicker)
-  - [SSCheckMarkStyle.SSCheckMark](SSCheckMarkStyle_SSCheckMark)
+  - [ACKImagePicker](/ACKImagePicker)
+  - [SSCheckMark](/SSCheckMark)
 
 </details>

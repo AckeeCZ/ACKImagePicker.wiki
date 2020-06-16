@@ -10,9 +10,25 @@ open class ACKImagePicker: UINavigationController
 
 `UINavigationController`
 
+## Initializers
+
+### `init()`
+
+``` swift
+convenience init()
+```
+
 ## Properties
 
-## maximumNumberOfImages
+### `onImagesPicked`
+
+Called when user finished selecting images
+
+``` swift
+var onImagesPicked: (([UIImage]) -> Void)?
+```
+
+### `maximumNumberOfImages`
 
 Maximum number of images that user can select
 
@@ -20,10 +36,8 @@ Maximum number of images that user can select
 var maximumNumberOfImages: Int?
 ```
 
-## onImagesPicked
-
-Called when user finished selecting images
+### `rootController`
 
 ``` swift
-var onImagesPicked: (([UIImage]) -> Void)?
+var rootController: ImagePickerViewController!
 ```
