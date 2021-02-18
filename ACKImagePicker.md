@@ -10,14 +10,6 @@ open class ACKImagePicker: UINavigationController
 
 `UINavigationController`
 
-## Initializers
-
-### `init()`
-
-``` swift
-convenience init()
-```
-
 ## Properties
 
 ### `onImagesPicked`
@@ -36,8 +28,10 @@ Maximum number of images that user can select
 var maximumNumberOfImages: Int?
 ```
 
-### `rootController`
+### `tintColor`
+
+Tint color used in navigation bar, check mark and progress
 
 ``` swift
-var rootController: ImagePickerViewController!
+var tintColor: UIColor?
 ```

@@ -1,7 +1,8 @@
 <details>
 <summary>Types</summary>
 
-  - [ACKImagePicker](/ACKImagePicker)
-  - [SSCheckMark](/SSCheckMark)
+  - [ACKImagePicker](./ACKImagePicker)
+  - [CircularProgressView](./CircularProgressView)
+  - [SSCheckMark](./SSCheckMark)
 
 </details>
