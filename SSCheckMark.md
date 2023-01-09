@@ -1,7 +1,7 @@
 # SSCheckMark
 
 ``` swift
-open class SSCheckMark: UIView
+open class SSCheckMark: UIView 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ open class SSCheckMark: UIView
 ### `init?(coder:)`
 
 ``` swift
-public required init?(coder aDecoder: NSCoder)
+public required init?(coder aDecoder: NSCoder) 
 ```
 
 ### `init(frame:)`
 
 ``` swift
-public override init(frame: CGRect)
+public override init(frame: CGRect) 
 ```
 
 ## Properties
@@ -27,7 +27,7 @@ public override init(frame: CGRect)
 ### `isChecked`
 
 ``` swift
-var isChecked: Bool = false
+open var isChecked: Bool = false 
 ```
 
 ## Methods
@@ -35,5 +35,5 @@ var isChecked: Bool = false
 ### `draw(_:)`
 
 ``` swift
-open override func draw(_ rect: CGRect)
+open override func draw(_ rect: CGRect) 
 ```

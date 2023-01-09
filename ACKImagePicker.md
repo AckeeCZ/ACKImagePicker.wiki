@@ -3,7 +3,7 @@
 View controller that enables users to select image from the user's media library
 
 ``` swift
-open class ACKImagePicker: UINavigationController
+open class ACKImagePicker: UINavigationController 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ open class ACKImagePicker: UINavigationController
 Called when user finished selecting images
 
 ``` swift
-var onImagesPicked: (([UIImage]) -> Void)?
+open var onImagesPicked: (([UIImage]) -> Void)? 
 ```
 
 ### `maximumNumberOfImages`
@@ -25,7 +25,7 @@ var onImagesPicked: (([UIImage]) -> Void)?
 Maximum number of images that user can select
 
 ``` swift
-var maximumNumberOfImages: Int?
+open var maximumNumberOfImages: Int? 
 ```
 
 ### `tintColor`
@@ -33,5 +33,5 @@ var maximumNumberOfImages: Int?
 Tint color used in navigation bar, check mark and progress
 
 ``` swift
-var tintColor: UIColor?
+open var tintColor: UIColor? 
 ```
